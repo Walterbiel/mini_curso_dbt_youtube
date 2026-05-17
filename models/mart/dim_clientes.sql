@@ -1,5 +1,3 @@
-
-{{ config(materialized='table') }}
 -- marts/dim_clientes.sql
 -- Dimensão de clientes para análise
 -- Materialização: table (snapshot dos clientes com métricas agregadas)

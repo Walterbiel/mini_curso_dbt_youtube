@@ -1,5 +1,3 @@
-{{ config(materialized='table') }}
-
 with source as (
     -- source() = "vou buscar de uma tabela raw"
     select * from {{ source('raw', 'raw_clientes') }}
