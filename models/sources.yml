@@ -1,0 +1,12 @@
+# modeles/source.yml
+version: 1
+
+sources:
+  - name: raw
+    schema: public
+    tables: 
+      - name: raw_clientes
+      - name: raw_pedidos
+      - name: raw_produtos
+
+
